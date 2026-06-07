@@ -1,0 +1,22 @@
+{
+  "name": "discord-team-management-bot",
+  "version": "1.0.0",
+  "description": "Discord team management bot with rosters, invites, divisions, and captain role editing.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "reset-db": "node -e \"const fs=require('fs'); if(fs.existsSync('./data/teams.db')) fs.unlinkSync('./data/teams.db'); console.log('Database reset. Run npm start to recreate it.');\""
+  },
+  "dependencies": {
+    "@discordjs/rest": "^2.4.3",
+    "better-sqlite3": "^11.7.0",
+    "discord-api-types": "^0.37.114",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
